@@ -4,8 +4,8 @@
   "description": "Express API for sending emails with Nodemailer",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js"
+    "start": "node initiate && node src/index.js",
+    "dev": "node initiate && node --watch src/index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
